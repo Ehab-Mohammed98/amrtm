@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آمر تم | منصة خدمات قطاع الأعمال</title>
+
+  <!-- خط Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ملف التنسيق الخارجي -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-icon">آ</div>
+        <div class="brand-text">
+          <strong>آمر تم</strong>
+          <span>لخدمات قطاع الأعمال</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="active">الرئيسية</a></li>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#consultants">المستشارون</a></li>
+        <li><a href="#about">عن المنصة</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-btn" type="button" id="langBtn">EN</button>
+        <a href="#login" class="btn btn-outline">دخول / تسجيل</a>
+        <a href="#join-provider" class="btn btn-primary">انضم كمقدم خدمة</a>
+      </div>
+
+      <button class="menu-toggle" type="button" id="menuToggle" aria-label="القائمة">☰</button>
+    </div>
+  </header>
+
+  <!-- قسم البطل (Hero Section) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>●</span>
+          منصة معتمدة وموثوقة · نافذة واحدة لخدمات الأعمال
+        </div>
+
+        <h1 class="hero-title">
+          نافذتك الموحدة لإنجاز كافة <span>معاملات قطاع الأعمال</span>
+        </h1>
+
+        <p class="hero-desc">
+          منصة آمر تم تربطك بنخبة من الشركاء، المستشارين، والمخلصين المعتمدين لإنجاز معاملاتك الحكومية والمهنية بكفاءة وسرعة وأمان تام.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#services" class="btn btn-primary">ابدأ طلب خدمة جديد ←</a>
+          <a href="#services" class="btn btn-outline">تصفح الخدمات</a>
+          <a href="#video" class="btn btn-ghost">▶ شاهد كيف تعمل المنصة</a>
+        </div>
+
+        <!-- شريط الموثوقية -->
+        <div class="trust-strip">
+          <div class="trust-item">
+            <div class="trust-icon">🏛</div>
+            <div>
+              <small>سجل تجاري معتمد</small>
+              <strong>7036125610</strong>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">✔</div>
+            <div>
+              <small>موثّق لدى المركز السعودي للأعمال</small>
+              <strong>0000160641</strong>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">🔒</div>
+            <div>
+              <small>حماية المعلومات</small>
+              <strong>بيانات مشفرة وآمنة</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-visual" aria-label="آلية تقديم الطلب">
+        <div class="visual-header">
+          <strong>مسار إنجاز معاملتك</strong>
+          <span class="status-pill">● متاح الآن</span>
+        </div>
+
+        <div class="mini-steps">
+          <div class="mini-step">
+            <div class="step-num">1</div>
+            <div>
+              <h4>اختر الجهة أو التخصص</h4>
+              <p>وزارات، محاماة، تخليص جمركي، استشارات مالية وهندسية</p>
+            </div>
+          </div>
+
+          <div class="mini-step">
+            <div class="step-num">2</div>
+            <div>
+              <h4>ارفع المستندات المطلوبة</h4>
+              <p>رفع آمن لصيغ PDF, JPG, PNG, DOC بحد أقصى 10MB</p>
+            </div>
+          </div>
+
+          <div class="mini-step">
+            <div class="step-num">3</div>
+            <div>
+              <h4>تابع التنفيذ حتى الإغلاق</h4>
+              <p>إسناد فوري للمختص مع رقم مرجعي واضح لمتابعة الطلب</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-footer">
+          <span>تحتاج مساعدة فورية؟</span>
+          <strong>920002164</strong>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- قسم شبكة الخدمات والجهات -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>اختر جهة الخدمة أو التخصص</h2>
+        <p>تصفّح الجهات والمكاتب الاستشارية المعتمدة وابدأ طلبك مباشرة خلال دقائق.</p>
+      </div>
+
+      <!-- البحث والفلترة -->
+      <div class="services-controls">
+        <div class="search-box">
+          <input type="text" id="serviceSearch" placeholder="ابحث عن خدمة أو جهة (مثال: محاماة، جمارك، وزارة...)" />
+          <span class="search-icon">🔍</span>
+        </div>
+
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="gov">جهات حكومية</button>
+          <button class="filter-btn" data-filter="legal">قانوني وتجاري</button>
+          <button class="filter-btn" data-filter="consulting">استشارات</button>
+          <button class="filter-btn" data-filter="logistics">تخليص وخدمات</button>
+        </div>
+      </div>
+
+      <!-- شبكة البطاقات -->
+      <div class="services-grid" id="servicesGrid">
+        <article class="service-card" data-category="gov" data-title="الوزارات والهيئات الحكومية">
+          <div class="card-icon">🏛</div>
+          <h3>الوزارات والهيئات</h3>
+          <p>إنجاز المعاملات والتصاريح والتسجيلات لدى الوزارات والهيئات الرسمية.</p>
+          <button class="card-action" type="button" data-service="الوزارات والهيئات">ابدأ الطلب ←</button>
+        </article>
+
+        <article class="service-card" data-category="legal" data-title="مكاتب المحاماة والاستشارات القانونية">
+          <div class="card-icon">⚖</div>
+          <h3>مكاتب المحاماة</h3>
+          <p>صياغة العقود النظامية، التمثيل القانوني، وتسوية المنازعات التجارية.</p>
+          <button class="card-action" type="button" data-service="مكاتب المحاماة">ابدأ الطلب ←</button>
+        </article>
+
+        <article class="service-card" data-category="logistics" data-title="شركات التخليص الجمركي">
+          <div class="card-icon">🚢</div>
+          <h3>شركات التخليص الجمركي</h3>
+          <p>فسح الشحنات، إصدار البيانات الجمركية، ومتابعة الاستيراد والتصدير.</p>
+          <button class="card-action" type="button" data-service="شركات التخليص الجمركي">ابدأ الطلب ←</button>
+        </article>
+
+        <article class="service-card" data-category="consulting" data-title="الاستشارات المالية والضريبية">
+          <div class="card-icon">📊</div>
+          <h3>الاستشارات المالية والضريبية</h3>
+          <p>الإقرارات الزكوية والضريبية، القوائم المالية، والتخطيط المالي للمنشآت.</p>
+          <button class="card-action" type="button" data-service="الاستشارات المالية والضريبية">ابدأ الطلب ←</button>
+        </article>
+
+        <article class="service-card" data-category="consulting" data-title="الاستشارات الهندسية والفنية">
+          <div class="card-icon">📐</div>
+          <h3>الاستشارات الهندسية</h3>
+          <p>التراخيص الإنشائية، المخططات المعتمدة، والإشراف الفني للمشاريع.</p>
+          <button class="card-action" type="button" data-service="الاستشارات الهندسية">ابدأ الطلب ←</button>
+        </article>
+
+        <article class="service-card" data-category="gov" data-title="الشركات الحكومية والقنصليات والوكالات التجارية">
+          <div class="card-icon">🏢</div>
+          <h3>القنصليات والوكالات</h3>
+          <p>التصديقات القنصلية، الوكالات التجارية، والامتياز التجاري للشركات.</p>
+          <button class="card-action" type="button" data-service="القنصليات والوكالات">ابدأ الطلب ←</button>
+        </article>
+      </div>
+
+      <p class="no-results" id="noResults" hidden>لا توجد نتائج مطابقة لبحثك حالياً.</p>
+    </div>
+  </section>
+
+  <!-- ملف الجافاسكريبت الخارجي -->
+  <script src="js/script.js"></script>
+</body>
+</html>
